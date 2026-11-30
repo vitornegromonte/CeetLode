@@ -41,7 +41,7 @@
 
 ## Phase 2: Core Data and API
 
-- [ ] Task 6: Add exercise, rubric, reference-answer, submission, and rubric-match migrations.
+- [x] Task 6: Add exercise, rubric, reference-answer, submission, and rubric-match migrations.
   - Acceptance: PostgreSQL schema matches the MVP domain model.
   - Verify: Alembic upgrade/downgrade test.
   - Dependencies: Task 5.

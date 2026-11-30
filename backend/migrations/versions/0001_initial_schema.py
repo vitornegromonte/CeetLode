@@ -6,7 +6,6 @@ Revises:
 
 from collections.abc import Sequence
 
-
 revision: str = "0001_initial_schema"
 down_revision: str | Sequence[str] | None = None
 branch_labels: str | Sequence[str] | None = None
