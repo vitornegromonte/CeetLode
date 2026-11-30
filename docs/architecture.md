@@ -67,7 +67,7 @@ The MVP needs these core entities:
 - `ReferenceAnswer`: explanation and optimization proposal.
 - `Submission`: the submitted explanation and optimization text for one exercise attempt.
 - `SubmissionRubricMatch`: user-selected rubric items covered by a finalized submission.
-- `Progress`: exercise completion status and timestamps derived from submissions.
+- `Progress`: exercise completion status and timestamps derived from submissions; it is not stored separately.
 
 Submission fields are immutable after finalization. Every finalized attempt is retained as a separate PostgreSQL submission record. Draft fields are stored in Redis and may be overwritten. Saving a final submission creates a new immutable PostgreSQL submission record and invalidates the matching Redis draft.
 
